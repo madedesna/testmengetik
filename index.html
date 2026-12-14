@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster - Tes Kecepatan Mengetik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">T</span>
+            <span>Type<span class="highlight">Master</span></span>
+        </div>
+
+        <nav>
+            <a href="#beranda" class="active">Beranda</a>
+            <a href="#tes">Mulai Tes</a>
+            <a href="#tentang">Tentang</a>
+        </nav>
+
+        <div class="nav-label">
+            <span class="status-dot"></span>
+            Siap Mengetik
+        </div>
+    </header>
+
+    <main class="container" id="beranda">
+
+        <section class="hero">
+            <span class="tag">✦ UJI KEMAMPUAN MENGETIKMU</span>
+
+            <h1>Seberapa cepat<br>
+                kamu bisa <span>mengetik?</span>
+            </h1>
+
+            <p>
+                Uji kecepatan dan ketepatan mengetikmu.
+                Tantang dirimu dan tingkatkan kemampuan
+                mengetik setiap hari.
+            </p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon">⌨</div>
+                <div>
+                    <h3 id="wpm">0</h3>
+                    <p>Kecepatan (WPM)</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">◎</div>
+                <div>
+                    <h3 id="accuracy">100%</h3>
+                    <p>Akurasi</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">◷</div>
+                <div>
+                    <h3 id="timer">60</h3>
+                    <p>Sisa Waktu (detik)</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✕</div>
+                <div>
+                    <h3 id="errors">0</h3>
+                    <p>Kesalahan</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="test-section" id="tes">
+
+            <div class="test-header">
+                <div>
+                    <h2>Mulai Tes Mengetik</h2>
+                    <p>Ketik teks berikut seakurat mungkin.</p>
+                </div>
+
+                <div class="duration">
+                    <span>Durasi:</span>
+                    <select id="duration">
+                        <option value="30">30 Detik</option>
+                        <option value="60" selected>60 Detik</option>
+                        <option value="120">120 Detik</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="typing-info">
+                <span>BAHASA INDONESIA</span>
+                <span id="test-status">● Belum dimulai</span>
+            </div>
+
+            <div class="typing-box" id="typingBox">
+                <div id="textDisplay" class="text-display"></div>
+                <textarea
+                    id="typingInput"
+                    placeholder="Klik di sini dan mulai mengetik..."
+                    spellcheck="false"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    disabled
+                ></textarea>
+            </div>
+
+            <div class="test-footer">
+                <p>Tekan tombol mulai untuk memulai tes.</p>
+
+                <button id="startBtn" class="btn-primary">
+                    Mulai Tes <span>→</span>
+                </button>
+            </div>
+
+        </section>
+
+        <section class="result-section" id="resultSection" hidden>
+            <div class="result-icon">🏆</div>
+            <h2>Tes Selesai!</h2>
+            <p>Berikut hasil tes kecepatan mengetikmu.</p>
+
+            <div class="result-grid">
+                <div class="result-card">
+                    <h3 id="finalWpm">0</h3>
+                    <span>WPM</span>
+                </div>
+                <div class="result-card">
+                    <h3 id="finalAccuracy">0%</h3>
+                    <span>Akurasi</span>
+                </div>
+                <div class="result-card">
+                    <h3 id="finalErrors">0</h3>
+                    <span>Kesalahan</span>
+                </div>
+                <div class="result-card">
+                    <h3 id="finalChars">0</h3>
+                    <span>Karakter Benar</span>
+                </div>
+            </div>
+
+            <p id="resultMessage" class="result-message"></p>
+
+            <button id="retryBtn" class="btn-primary">
+                ↻ Ulangi Tes
+            </button>
+        </section>
+
+        <section class="tips-section" id="tentang">
+            <div class="section-heading">
+                <span class="tag">TIPS MENGETIK</span>
+                <h2>Tingkatkan kemampuanmu</h2>
+                <p>Beberapa tips sederhana agar kemampuan mengetikmu semakin baik.</p>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <span>01</span>
+                    <h3>Perhatikan Posisi Jari</h3>
+                    <p>Gunakan posisi jari yang benar agar lebih nyaman saat mengetik.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>02</span>
+                    <h3>Utamakan Ketepatan</h3>
+                    <p>Biasakan mengetik dengan benar sebelum meningkatkan kecepatan.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>03</span>
+                    <h3>Berlatih Secara Rutin</h3>
+                    <p>Lakukan latihan setiap hari untuk meningkatkan kemampuan mengetik.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">
+            <span class="logo-icon">T</span>
+            <span>Type<span class="highlight">Master</span></span>
+        </div>
+        <p>© 2026 TypeMaster. Latih kemampuan mengetikmu.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
